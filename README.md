@@ -1,3 +1,14 @@
+---
+title: HandWriteSim 在线手写模拟器
+emoji: ✍️
+colorFrom: blue
+colorTo: purple
+sdk: gradio
+app_file: app.py
+python_version: "3.12"
+pinned: false
+---
+
 # 手写模拟器（HandWriteSim）
 
 把普通文本变成以假乱真的手写体图片：选择一款手写字体、一张信纸背景，程序会按真实的书写习惯排版并施加**字距、行距、字号、笔画位移、笔画旋转**等多种随机扰动，让每个字、每一页都独一无二。
